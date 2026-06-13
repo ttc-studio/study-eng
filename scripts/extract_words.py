@@ -12,8 +12,8 @@ try:
 except ImportError:
     sys.exit("pdfplumber 설치 필요: pip install pdfplumber")
 
-PDF_PATH = Path(__file__).parent.parent / "교육부 지정 초등필수 영어단어 800.pdf"
-OUT_PATH = Path(__file__).parent.parent / "vocab_app" / "assets" / "words.json"
+PDF_PATH = Path(__file__).parent.parent.parent / "교육부 지정 초등필수 영어단어 800.pdf"
+OUT_PATH = Path(__file__).parent.parent / "assets" / "words.json"
 
 CATEGORY_KEYWORDS = {
     "동물": ["animal", "동물"],

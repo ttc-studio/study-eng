@@ -1,22 +1,4802 @@
 [
-  {"id": "001", "english": "apple", "korean": "사과", "category": "음식"},
-  {"id": "002", "english": "banana", "korean": "바나나", "category": "음식"},
-  {"id": "003", "english": "orange", "korean": "오렌지", "category": "음식"},
-  {"id": "004", "english": "milk", "korean": "우유", "category": "음식"},
-  {"id": "005", "english": "bread", "korean": "빵", "category": "음식"},
-  {"id": "006", "english": "dog", "korean": "개", "category": "동물"},
-  {"id": "007", "english": "cat", "korean": "고양이", "category": "동물"},
-  {"id": "008", "english": "bird", "korean": "새", "category": "동물"},
-  {"id": "009", "english": "fish", "korean": "물고기", "category": "동물"},
-  {"id": "010", "english": "elephant", "korean": "코끼리", "category": "동물"},
-  {"id": "011", "english": "school", "korean": "학교", "category": "장소"},
-  {"id": "012", "english": "book", "korean": "책", "category": "학교"},
-  {"id": "013", "english": "pencil", "korean": "연필", "category": "학교"},
-  {"id": "014", "english": "desk", "korean": "책상", "category": "학교"},
-  {"id": "015", "english": "teacher", "korean": "선생님", "category": "학교"},
-  {"id": "016", "english": "mother", "korean": "어머니", "category": "가족"},
-  {"id": "017", "english": "father", "korean": "아버지", "category": "가족"},
-  {"id": "018", "english": "red", "korean": "빨간색", "category": "색깔"},
-  {"id": "019", "english": "blue", "korean": "파란색", "category": "색깔"},
-  {"id": "020", "english": "happy", "korean": "행복한", "category": "감정"}
+  {
+    "id": "001",
+    "english": "a. an",
+    "korean": "하나의",
+    "category": "기타"
+  },
+  {
+    "id": "002",
+    "english": "about",
+    "korean": "~에관하여",
+    "category": "기타"
+  },
+  {
+    "id": "003",
+    "english": "across",
+    "korean": "~을 가로질러",
+    "category": "기타"
+  },
+  {
+    "id": "004",
+    "english": "act",
+    "korean": "행동",
+    "category": "기타"
+  },
+  {
+    "id": "005",
+    "english": "address",
+    "korean": "주소",
+    "category": "기타"
+  },
+  {
+    "id": "006",
+    "english": "afraid",
+    "korean": "두려워하여",
+    "category": "기타"
+  },
+  {
+    "id": "007",
+    "english": "after",
+    "korean": "~후에",
+    "category": "기타"
+  },
+  {
+    "id": "008",
+    "english": "afternoon",
+    "korean": "오후",
+    "category": "기타"
+  },
+  {
+    "id": "009",
+    "english": "again",
+    "korean": "다시",
+    "category": "기타"
+  },
+  {
+    "id": "010",
+    "english": "age",
+    "korean": "나이",
+    "category": "기타"
+  },
+  {
+    "id": "011",
+    "english": "ago",
+    "korean": "~전에",
+    "category": "기타"
+  },
+  {
+    "id": "012",
+    "english": "air",
+    "korean": "공기",
+    "category": "기타"
+  },
+  {
+    "id": "013",
+    "english": "airport",
+    "korean": "공항",
+    "category": "기타"
+  },
+  {
+    "id": "014",
+    "english": "album",
+    "korean": "사진첩",
+    "category": "기타"
+  },
+  {
+    "id": "015",
+    "english": "all",
+    "korean": "모두",
+    "category": "기타"
+  },
+  {
+    "id": "016",
+    "english": "along",
+    "korean": "~을 따라서",
+    "category": "기타"
+  },
+  {
+    "id": "017",
+    "english": "always",
+    "korean": "항상",
+    "category": "기타"
+  },
+  {
+    "id": "018",
+    "english": "among",
+    "korean": "~사이에서",
+    "category": "기타"
+  },
+  {
+    "id": "019",
+    "english": "and",
+    "korean": "그리고",
+    "category": "기타"
+  },
+  {
+    "id": "020",
+    "english": "angry",
+    "korean": "성난",
+    "category": "기타"
+  },
+  {
+    "id": "021",
+    "english": "animal",
+    "korean": "동물",
+    "category": "기타"
+  },
+  {
+    "id": "022",
+    "english": "answer",
+    "korean": "대답",
+    "category": "기타"
+  },
+  {
+    "id": "023",
+    "english": "any",
+    "korean": "어떤",
+    "category": "기타"
+  },
+  {
+    "id": "024",
+    "english": "apartment",
+    "korean": "아파트",
+    "category": "기타"
+  },
+  {
+    "id": "025",
+    "english": "apple",
+    "korean": "사과",
+    "category": "기타"
+  },
+  {
+    "id": "026",
+    "english": "arm",
+    "korean": "팔",
+    "category": "기타"
+  },
+  {
+    "id": "027",
+    "english": "around",
+    "korean": "~주위에",
+    "category": "기타"
+  },
+  {
+    "id": "028",
+    "english": "arrive",
+    "korean": "도착하다",
+    "category": "기타"
+  },
+  {
+    "id": "029",
+    "english": "as",
+    "korean": "~같은/~로서",
+    "category": "기타"
+  },
+  {
+    "id": "030",
+    "english": "ask",
+    "korean": "묻다",
+    "category": "기타"
+  },
+  {
+    "id": "031",
+    "english": "at",
+    "korean": "~에",
+    "category": "기타"
+  },
+  {
+    "id": "032",
+    "english": "aunt",
+    "korean": "이모,고모",
+    "category": "기타"
+  },
+  {
+    "id": "033",
+    "english": "autumn",
+    "korean": "가을",
+    "category": "기타"
+  },
+  {
+    "id": "034",
+    "english": "away",
+    "korean": "떨어져",
+    "category": "기타"
+  },
+  {
+    "id": "035",
+    "english": "baby",
+    "korean": "아기",
+    "category": "기타"
+  },
+  {
+    "id": "036",
+    "english": "back",
+    "korean": "뒤에",
+    "category": "기타"
+  },
+  {
+    "id": "037",
+    "english": "bad",
+    "korean": "나쁜",
+    "category": "기타"
+  },
+  {
+    "id": "038",
+    "english": "bag",
+    "korean": "가방",
+    "category": "기타"
+  },
+  {
+    "id": "039",
+    "english": "ball",
+    "korean": "공",
+    "category": "기타"
+  },
+  {
+    "id": "040",
+    "english": "balloon",
+    "korean": "풍선",
+    "category": "기타"
+  },
+  {
+    "id": "041",
+    "english": "banana",
+    "korean": "바나나",
+    "category": "기타"
+  },
+  {
+    "id": "042",
+    "english": "band",
+    "korean": "끈/악단",
+    "category": "기타"
+  },
+  {
+    "id": "043",
+    "english": "bank",
+    "korean": "은행",
+    "category": "기타"
+  },
+  {
+    "id": "044",
+    "english": "base",
+    "korean": "기초",
+    "category": "기타"
+  },
+  {
+    "id": "045",
+    "english": "basket",
+    "korean": "바구니",
+    "category": "기타"
+  },
+  {
+    "id": "046",
+    "english": "bath",
+    "korean": "목욕",
+    "category": "기타"
+  },
+  {
+    "id": "047",
+    "english": "be",
+    "korean": "~이다",
+    "category": "기타"
+  },
+  {
+    "id": "048",
+    "english": "beach",
+    "korean": "해변",
+    "category": "기타"
+  },
+  {
+    "id": "049",
+    "english": "bear",
+    "korean": "곰",
+    "category": "기타"
+  },
+  {
+    "id": "050",
+    "english": "beautiful",
+    "korean": "아름다움",
+    "category": "기타"
+  },
+  {
+    "id": "051",
+    "english": "because",
+    "korean": "~때문에",
+    "category": "기타"
+  },
+  {
+    "id": "052",
+    "english": "become",
+    "korean": "~이되다",
+    "category": "기타"
+  },
+  {
+    "id": "053",
+    "english": "bed",
+    "korean": "침대",
+    "category": "기타"
+  },
+  {
+    "id": "054",
+    "english": "before",
+    "korean": "~전에",
+    "category": "기타"
+  },
+  {
+    "id": "055",
+    "english": "begin",
+    "korean": "시작하다",
+    "category": "기타"
+  },
+  {
+    "id": "056",
+    "english": "behind",
+    "korean": "~뒤에",
+    "category": "기타"
+  },
+  {
+    "id": "057",
+    "english": "bell",
+    "korean": "종",
+    "category": "기타"
+  },
+  {
+    "id": "058",
+    "english": "below",
+    "korean": "~아래",
+    "category": "기타"
+  },
+  {
+    "id": "059",
+    "english": "bench",
+    "korean": "긴의자",
+    "category": "기타"
+  },
+  {
+    "id": "060",
+    "english": "beside",
+    "korean": "~곁에",
+    "category": "기타"
+  },
+  {
+    "id": "061",
+    "english": "between",
+    "korean": "~사이에",
+    "category": "기타"
+  },
+  {
+    "id": "062",
+    "english": "bicycle",
+    "korean": "자전거",
+    "category": "기타"
+  },
+  {
+    "id": "063",
+    "english": "big",
+    "korean": "큰",
+    "category": "기타"
+  },
+  {
+    "id": "064",
+    "english": "bird",
+    "korean": "새",
+    "category": "기타"
+  },
+  {
+    "id": "065",
+    "english": "birthday",
+    "korean": "생일",
+    "category": "기타"
+  },
+  {
+    "id": "066",
+    "english": "black",
+    "korean": "검정색",
+    "category": "기타"
+  },
+  {
+    "id": "067",
+    "english": "blow",
+    "korean": "불다",
+    "category": "기타"
+  },
+  {
+    "id": "068",
+    "english": "blue",
+    "korean": "푸른",
+    "category": "기타"
+  },
+  {
+    "id": "069",
+    "english": "board",
+    "korean": "판자",
+    "category": "기타"
+  },
+  {
+    "id": "070",
+    "english": "boat",
+    "korean": "배",
+    "category": "기타"
+  },
+  {
+    "id": "071",
+    "english": "body",
+    "korean": "몸",
+    "category": "기타"
+  },
+  {
+    "id": "072",
+    "english": "book",
+    "korean": "책",
+    "category": "기타"
+  },
+  {
+    "id": "073",
+    "english": "bottle",
+    "korean": "병",
+    "category": "기타"
+  },
+  {
+    "id": "074",
+    "english": "bowl",
+    "korean": "사발",
+    "category": "기타"
+  },
+  {
+    "id": "075",
+    "english": "box",
+    "korean": "상자",
+    "category": "기타"
+  },
+  {
+    "id": "076",
+    "english": "boy",
+    "korean": "소년",
+    "category": "기타"
+  },
+  {
+    "id": "077",
+    "english": "bread",
+    "korean": "빵",
+    "category": "기타"
+  },
+  {
+    "id": "078",
+    "english": "break",
+    "korean": "깨뜨리다",
+    "category": "기타"
+  },
+  {
+    "id": "079",
+    "english": "breakfast",
+    "korean": "아침",
+    "category": "기타"
+  },
+  {
+    "id": "080",
+    "english": "bridge",
+    "korean": "다리",
+    "category": "기타"
+  },
+  {
+    "id": "081",
+    "english": "bright",
+    "korean": "밝은",
+    "category": "기타"
+  },
+  {
+    "id": "082",
+    "english": "bring",
+    "korean": "가져오다",
+    "category": "기타"
+  },
+  {
+    "id": "083",
+    "english": "brother",
+    "korean": "형제",
+    "category": "기타"
+  },
+  {
+    "id": "084",
+    "english": "brown",
+    "korean": "갈색",
+    "category": "기타"
+  },
+  {
+    "id": "085",
+    "english": "brush",
+    "korean": "솔",
+    "category": "기타"
+  },
+  {
+    "id": "086",
+    "english": "build",
+    "korean": "건설하다",
+    "category": "기타"
+  },
+  {
+    "id": "087",
+    "english": "burn",
+    "korean": "불타다",
+    "category": "기타"
+  },
+  {
+    "id": "088",
+    "english": "bus",
+    "korean": "버스",
+    "category": "기타"
+  },
+  {
+    "id": "089",
+    "english": "busy",
+    "korean": "바쁜",
+    "category": "기타"
+  },
+  {
+    "id": "090",
+    "english": "but",
+    "korean": "그러나",
+    "category": "기타"
+  },
+  {
+    "id": "091",
+    "english": "butter",
+    "korean": "버터",
+    "category": "기타"
+  },
+  {
+    "id": "092",
+    "english": "button",
+    "korean": "단추",
+    "category": "기타"
+  },
+  {
+    "id": "093",
+    "english": "buy",
+    "korean": "사다",
+    "category": "기타"
+  },
+  {
+    "id": "094",
+    "english": "by",
+    "korean": "~옆에",
+    "category": "기타"
+  },
+  {
+    "id": "095",
+    "english": "bye",
+    "korean": "안녕",
+    "category": "기타"
+  },
+  {
+    "id": "096",
+    "english": "calendar",
+    "korean": "달력",
+    "category": "기타"
+  },
+  {
+    "id": "097",
+    "english": "cake",
+    "korean": "케이크",
+    "category": "기타"
+  },
+  {
+    "id": "098",
+    "english": "call",
+    "korean": "부르다",
+    "category": "기타"
+  },
+  {
+    "id": "099",
+    "english": "camera",
+    "korean": "사진기",
+    "category": "기타"
+  },
+  {
+    "id": "100",
+    "english": "camp",
+    "korean": "야영지",
+    "category": "기타"
+  },
+  {
+    "id": "101",
+    "english": "can",
+    "korean": "할수있다",
+    "category": "기타"
+  },
+  {
+    "id": "102",
+    "english": "candle",
+    "korean": "양초",
+    "category": "기타"
+  },
+  {
+    "id": "103",
+    "english": "candy",
+    "korean": "사탕",
+    "category": "기타"
+  },
+  {
+    "id": "104",
+    "english": "cap",
+    "korean": "모자",
+    "category": "기타"
+  },
+  {
+    "id": "105",
+    "english": "capital",
+    "korean": "수도/대문자",
+    "category": "기타"
+  },
+  {
+    "id": "106",
+    "english": "captain",
+    "korean": "우두머리",
+    "category": "기타"
+  },
+  {
+    "id": "107",
+    "english": "car",
+    "korean": "자동차",
+    "category": "기타"
+  },
+  {
+    "id": "108",
+    "english": "card",
+    "korean": "카드",
+    "category": "기타"
+  },
+  {
+    "id": "109",
+    "english": "care",
+    "korean": "걱정/돌보다",
+    "category": "기타"
+  },
+  {
+    "id": "110",
+    "english": "carry",
+    "korean": "나르다",
+    "category": "기타"
+  },
+  {
+    "id": "111",
+    "english": "case",
+    "korean": "경우",
+    "category": "기타"
+  },
+  {
+    "id": "112",
+    "english": "cassette",
+    "korean": "카셋트",
+    "category": "기타"
+  },
+  {
+    "id": "113",
+    "english": "cat",
+    "korean": "고양이",
+    "category": "기타"
+  },
+  {
+    "id": "114",
+    "english": "catch",
+    "korean": "붙잡다",
+    "category": "기타"
+  },
+  {
+    "id": "115",
+    "english": "ceiling",
+    "korean": "천장",
+    "category": "기타"
+  },
+  {
+    "id": "116",
+    "english": "center",
+    "korean": "중앙",
+    "category": "기타"
+  },
+  {
+    "id": "117",
+    "english": "chair",
+    "korean": "의자",
+    "category": "기타"
+  },
+  {
+    "id": "118",
+    "english": "chalk",
+    "korean": "분필",
+    "category": "기타"
+  },
+  {
+    "id": "119",
+    "english": "chance",
+    "korean": "기회",
+    "category": "기타"
+  },
+  {
+    "id": "120",
+    "english": "change",
+    "korean": "바꾸다",
+    "category": "기타"
+  },
+  {
+    "id": "121",
+    "english": "cheap",
+    "korean": "값싼",
+    "category": "기타"
+  },
+  {
+    "id": "122",
+    "english": "cheese",
+    "korean": "치즈",
+    "category": "기타"
+  },
+  {
+    "id": "123",
+    "english": "chicken",
+    "korean": "닭",
+    "category": "기타"
+  },
+  {
+    "id": "124",
+    "english": "child",
+    "korean": "어린이",
+    "category": "기타"
+  },
+  {
+    "id": "125",
+    "english": "chopstick",
+    "korean": "젓가락",
+    "category": "기타"
+  },
+  {
+    "id": "126",
+    "english": "church",
+    "korean": "교회",
+    "category": "기타"
+  },
+  {
+    "id": "127",
+    "english": "circle",
+    "korean": "원",
+    "category": "기타"
+  },
+  {
+    "id": "128",
+    "english": "city",
+    "korean": "도시",
+    "category": "기타"
+  },
+  {
+    "id": "129",
+    "english": "class",
+    "korean": "학급",
+    "category": "기타"
+  },
+  {
+    "id": "130",
+    "english": "classmate",
+    "korean": "동급생",
+    "category": "기타"
+  },
+  {
+    "id": "131",
+    "english": "clean",
+    "korean": "깨끗한",
+    "category": "기타"
+  },
+  {
+    "id": "132",
+    "english": "climb",
+    "korean": "오르다",
+    "category": "기타"
+  },
+  {
+    "id": "133",
+    "english": "clock",
+    "korean": "시계",
+    "category": "기타"
+  },
+  {
+    "id": "134",
+    "english": "close",
+    "korean": "닫다",
+    "category": "기타"
+  },
+  {
+    "id": "135",
+    "english": "clothes",
+    "korean": "옷",
+    "category": "기타"
+  },
+  {
+    "id": "136",
+    "english": "cloud",
+    "korean": "구름",
+    "category": "기타"
+  },
+  {
+    "id": "137",
+    "english": "club",
+    "korean": "클럽",
+    "category": "기타"
+  },
+  {
+    "id": "138",
+    "english": "coat",
+    "korean": "코트",
+    "category": "기타"
+  },
+  {
+    "id": "139",
+    "english": "coffee",
+    "korean": "커피",
+    "category": "기타"
+  },
+  {
+    "id": "140",
+    "english": "coin",
+    "korean": "동전",
+    "category": "기타"
+  },
+  {
+    "id": "141",
+    "english": "cold",
+    "korean": "추운",
+    "category": "기타"
+  },
+  {
+    "id": "142",
+    "english": "color",
+    "korean": "색깔",
+    "category": "기타"
+  },
+  {
+    "id": "143",
+    "english": "come",
+    "korean": "오다",
+    "category": "기타"
+  },
+  {
+    "id": "144",
+    "english": "computer",
+    "korean": "컴퓨터",
+    "category": "기타"
+  },
+  {
+    "id": "145",
+    "english": "cook",
+    "korean": "요리하다",
+    "category": "기타"
+  },
+  {
+    "id": "146",
+    "english": "cool",
+    "korean": "시원한",
+    "category": "기타"
+  },
+  {
+    "id": "147",
+    "english": "copy",
+    "korean": "사본/베끼다",
+    "category": "기타"
+  },
+  {
+    "id": "148",
+    "english": "corner",
+    "korean": "모퉁이",
+    "category": "기타"
+  },
+  {
+    "id": "149",
+    "english": "count",
+    "korean": "세다",
+    "category": "기타"
+  },
+  {
+    "id": "150",
+    "english": "country",
+    "korean": "지역",
+    "category": "기타"
+  },
+  {
+    "id": "151",
+    "english": "course",
+    "korean": "과정",
+    "category": "기타"
+  },
+  {
+    "id": "152",
+    "english": "cousin",
+    "korean": "사촌",
+    "category": "기타"
+  },
+  {
+    "id": "153",
+    "english": "cover",
+    "korean": "덮다",
+    "category": "기타"
+  },
+  {
+    "id": "154",
+    "english": "cow",
+    "korean": "암소",
+    "category": "기타"
+  },
+  {
+    "id": "155",
+    "english": "crayon",
+    "korean": "크레옹",
+    "category": "기타"
+  },
+  {
+    "id": "156",
+    "english": "cream",
+    "korean": "크림",
+    "category": "기타"
+  },
+  {
+    "id": "157",
+    "english": "cross",
+    "korean": "가로지르다",
+    "category": "기타"
+  },
+  {
+    "id": "158",
+    "english": "cry",
+    "korean": "울다",
+    "category": "기타"
+  },
+  {
+    "id": "159",
+    "english": "cup",
+    "korean": "컵",
+    "category": "기타"
+  },
+  {
+    "id": "160",
+    "english": "curtain",
+    "korean": "커튼",
+    "category": "기타"
+  },
+  {
+    "id": "161",
+    "english": "cut",
+    "korean": "자르다",
+    "category": "기타"
+  },
+  {
+    "id": "162",
+    "english": "dad(dy)",
+    "korean": "아빠/아버지",
+    "category": "기타"
+  },
+  {
+    "id": "163",
+    "english": "dance",
+    "korean": "춤추다",
+    "category": "기타"
+  },
+  {
+    "id": "164",
+    "english": "danger",
+    "korean": "위험한",
+    "category": "기타"
+  },
+  {
+    "id": "165",
+    "english": "dark",
+    "korean": "어두운",
+    "category": "기타"
+  },
+  {
+    "id": "166",
+    "english": "date",
+    "korean": "날짜",
+    "category": "기타"
+  },
+  {
+    "id": "167",
+    "english": "daughter",
+    "korean": "딸",
+    "category": "기타"
+  },
+  {
+    "id": "168",
+    "english": "day",
+    "korean": "낮/하루",
+    "category": "기타"
+  },
+  {
+    "id": "169",
+    "english": "dead",
+    "korean": "죽은",
+    "category": "기타"
+  },
+  {
+    "id": "170",
+    "english": "deep",
+    "korean": "깊은",
+    "category": "기타"
+  },
+  {
+    "id": "171",
+    "english": "dear",
+    "korean": "존경하는",
+    "category": "기타"
+  },
+  {
+    "id": "172",
+    "english": "desk",
+    "korean": "책상",
+    "category": "기타"
+  },
+  {
+    "id": "173",
+    "english": "dial",
+    "korean": "다이얼",
+    "category": "기타"
+  },
+  {
+    "id": "174",
+    "english": "diary",
+    "korean": "일기",
+    "category": "기타"
+  },
+  {
+    "id": "175",
+    "english": "dictionary",
+    "korean": "사전",
+    "category": "기타"
+  },
+  {
+    "id": "176",
+    "english": "die",
+    "korean": "죽다",
+    "category": "기타"
+  },
+  {
+    "id": "177",
+    "english": "dinner",
+    "korean": "저녁",
+    "category": "기타"
+  },
+  {
+    "id": "178",
+    "english": "dirty",
+    "korean": "더러운",
+    "category": "기타"
+  },
+  {
+    "id": "179",
+    "english": "dish",
+    "korean": "큰접시",
+    "category": "기타"
+  },
+  {
+    "id": "180",
+    "english": "do",
+    "korean": "하다",
+    "category": "기타"
+  },
+  {
+    "id": "181",
+    "english": "doctor",
+    "korean": "의사",
+    "category": "기타"
+  },
+  {
+    "id": "182",
+    "english": "dog",
+    "korean": "개",
+    "category": "기타"
+  },
+  {
+    "id": "183",
+    "english": "doll",
+    "korean": "인형",
+    "category": "기타"
+  },
+  {
+    "id": "184",
+    "english": "dollar",
+    "korean": "달러",
+    "category": "기타"
+  },
+  {
+    "id": "185",
+    "english": "dolphin",
+    "korean": "돌고래",
+    "category": "기타"
+  },
+  {
+    "id": "186",
+    "english": "door",
+    "korean": "문",
+    "category": "기타"
+  },
+  {
+    "id": "187",
+    "english": "down",
+    "korean": "아래에",
+    "category": "기타"
+  },
+  {
+    "id": "188",
+    "english": "draw",
+    "korean": "그리다",
+    "category": "기타"
+  },
+  {
+    "id": "189",
+    "english": "dream",
+    "korean": "꿈",
+    "category": "기타"
+  },
+  {
+    "id": "190",
+    "english": "dress",
+    "korean": "드레스",
+    "category": "기타"
+  },
+  {
+    "id": "191",
+    "english": "drink",
+    "korean": "마시다",
+    "category": "기타"
+  },
+  {
+    "id": "192",
+    "english": "drive",
+    "korean": "운전하다",
+    "category": "기타"
+  },
+  {
+    "id": "193",
+    "english": "drop",
+    "korean": "떨어지다/방울",
+    "category": "기타"
+  },
+  {
+    "id": "194",
+    "english": "drum",
+    "korean": "북",
+    "category": "기타"
+  },
+  {
+    "id": "195",
+    "english": "dry",
+    "korean": "마른",
+    "category": "기타"
+  },
+  {
+    "id": "196",
+    "english": "duck",
+    "korean": "오리",
+    "category": "기타"
+  },
+  {
+    "id": "197",
+    "english": "ear",
+    "korean": "귀",
+    "category": "기타"
+  },
+  {
+    "id": "198",
+    "english": "early",
+    "korean": "일찍",
+    "category": "기타"
+  },
+  {
+    "id": "199",
+    "english": "earth",
+    "korean": "지구",
+    "category": "기타"
+  },
+  {
+    "id": "200",
+    "english": "east",
+    "korean": "동쪽",
+    "category": "기타"
+  },
+  {
+    "id": "201",
+    "english": "easy",
+    "korean": "쉬운",
+    "category": "기타"
+  },
+  {
+    "id": "202",
+    "english": "eat",
+    "korean": "먹다",
+    "category": "기타"
+  },
+  {
+    "id": "203",
+    "english": "egg",
+    "korean": "계란",
+    "category": "기타"
+  },
+  {
+    "id": "204",
+    "english": "empty",
+    "korean": "텅빈",
+    "category": "기타"
+  },
+  {
+    "id": "205",
+    "english": "end",
+    "korean": "끝",
+    "category": "기타"
+  },
+  {
+    "id": "206",
+    "english": "engine",
+    "korean": "엔진",
+    "category": "기타"
+  },
+  {
+    "id": "207",
+    "english": "enjoy",
+    "korean": "즐기다",
+    "category": "기타"
+  },
+  {
+    "id": "208",
+    "english": "enough",
+    "korean": "충분한",
+    "category": "기타"
+  },
+  {
+    "id": "209",
+    "english": "eraser",
+    "korean": "지우개",
+    "category": "기타"
+  },
+  {
+    "id": "210",
+    "english": "evening",
+    "korean": "저녁",
+    "category": "기타"
+  },
+  {
+    "id": "211",
+    "english": "every",
+    "korean": "모든/모두의",
+    "category": "기타"
+  },
+  {
+    "id": "212",
+    "english": "example",
+    "korean": "예/보기",
+    "category": "기타"
+  },
+  {
+    "id": "213",
+    "english": "exellent",
+    "korean": "뛰어난",
+    "category": "기타"
+  },
+  {
+    "id": "214",
+    "english": "excite",
+    "korean": "흥분시키다",
+    "category": "기타"
+  },
+  {
+    "id": "215",
+    "english": "excuse",
+    "korean": "용서하다",
+    "category": "기타"
+  },
+  {
+    "id": "216",
+    "english": "exercise",
+    "korean": "연습",
+    "category": "기타"
+  },
+  {
+    "id": "217",
+    "english": "eye",
+    "korean": "눈",
+    "category": "기타"
+  },
+  {
+    "id": "218",
+    "english": "face",
+    "korean": "얼굴",
+    "category": "기타"
+  },
+  {
+    "id": "219",
+    "english": "fact",
+    "korean": "사실",
+    "category": "기타"
+  },
+  {
+    "id": "220",
+    "english": "fair",
+    "korean": "공정한",
+    "category": "기타"
+  },
+  {
+    "id": "221",
+    "english": "fall",
+    "korean": "가을/떨어지다",
+    "category": "기타"
+  },
+  {
+    "id": "222",
+    "english": "family",
+    "korean": "가족",
+    "category": "기타"
+  },
+  {
+    "id": "223",
+    "english": "far",
+    "korean": "멀리떨어진",
+    "category": "기타"
+  },
+  {
+    "id": "224",
+    "english": "farm",
+    "korean": "농장",
+    "category": "기타"
+  },
+  {
+    "id": "225",
+    "english": "fast",
+    "korean": "빠른",
+    "category": "기타"
+  },
+  {
+    "id": "226",
+    "english": "fat",
+    "korean": "쌀찐",
+    "category": "기타"
+  },
+  {
+    "id": "227",
+    "english": "famous",
+    "korean": "유명한",
+    "category": "기타"
+  },
+  {
+    "id": "228",
+    "english": "father",
+    "korean": "아버지",
+    "category": "기타"
+  },
+  {
+    "id": "229",
+    "english": "feel",
+    "korean": "느끼다",
+    "category": "기타"
+  },
+  {
+    "id": "230",
+    "english": "few",
+    "korean": "다소양이적은",
+    "category": "기타"
+  },
+  {
+    "id": "231",
+    "english": "field",
+    "korean": "들판/경기장",
+    "category": "기타"
+  },
+  {
+    "id": "232",
+    "english": "fight",
+    "korean": "싸움",
+    "category": "기타"
+  },
+  {
+    "id": "233",
+    "english": "fill",
+    "korean": "채우다",
+    "category": "기타"
+  },
+  {
+    "id": "234",
+    "english": "film",
+    "korean": "필름",
+    "category": "기타"
+  },
+  {
+    "id": "235",
+    "english": "find",
+    "korean": "찾다",
+    "category": "기타"
+  },
+  {
+    "id": "236",
+    "english": "fine",
+    "korean": "좋은/맑은",
+    "category": "기타"
+  },
+  {
+    "id": "237",
+    "english": "finger",
+    "korean": "손가락",
+    "category": "기타"
+  },
+  {
+    "id": "238",
+    "english": "finish",
+    "korean": "끝내다",
+    "category": "기타"
+  },
+  {
+    "id": "239",
+    "english": "fire",
+    "korean": "불",
+    "category": "기타"
+  },
+  {
+    "id": "240",
+    "english": "fish",
+    "korean": "고기/낚시하다",
+    "category": "기타"
+  },
+  {
+    "id": "241",
+    "english": "fix",
+    "korean": "고정시키다",
+    "category": "기타"
+  },
+  {
+    "id": "242",
+    "english": "flag",
+    "korean": "깃발",
+    "category": "기타"
+  },
+  {
+    "id": "243",
+    "english": "floor",
+    "korean": "마루",
+    "category": "기타"
+  },
+  {
+    "id": "244",
+    "english": "flower",
+    "korean": "꽃",
+    "category": "기타"
+  },
+  {
+    "id": "245",
+    "english": "fly",
+    "korean": "날다",
+    "category": "기타"
+  },
+  {
+    "id": "246",
+    "english": "follow",
+    "korean": "뒤를따르다",
+    "category": "기타"
+  },
+  {
+    "id": "247",
+    "english": "food",
+    "korean": "음식",
+    "category": "기타"
+  },
+  {
+    "id": "248",
+    "english": "fool",
+    "korean": "바보",
+    "category": "기타"
+  },
+  {
+    "id": "249",
+    "english": "foot",
+    "korean": "발",
+    "category": "기타"
+  },
+  {
+    "id": "250",
+    "english": "for",
+    "korean": "~을 위하여/~동안",
+    "category": "기타"
+  },
+  {
+    "id": "251",
+    "english": "forget",
+    "korean": "잊다",
+    "category": "기타"
+  },
+  {
+    "id": "252",
+    "english": "fork",
+    "korean": "포크",
+    "category": "기타"
+  },
+  {
+    "id": "253",
+    "english": "free",
+    "korean": "자유로운",
+    "category": "기타"
+  },
+  {
+    "id": "254",
+    "english": "fresh",
+    "korean": "시선한",
+    "category": "기타"
+  },
+  {
+    "id": "255",
+    "english": "friend",
+    "korean": "친구",
+    "category": "기타"
+  },
+  {
+    "id": "256",
+    "english": "from",
+    "korean": "~로부터",
+    "category": "기타"
+  },
+  {
+    "id": "257",
+    "english": "front",
+    "korean": "앞/정면",
+    "category": "기타"
+  },
+  {
+    "id": "258",
+    "english": "fruit",
+    "korean": "과일",
+    "category": "기타"
+  },
+  {
+    "id": "259",
+    "english": "full",
+    "korean": "가득찬",
+    "category": "기타"
+  },
+  {
+    "id": "260",
+    "english": "fun",
+    "korean": "즐거움",
+    "category": "기타"
+  },
+  {
+    "id": "261",
+    "english": "game",
+    "korean": "놀이",
+    "category": "기타"
+  },
+  {
+    "id": "262",
+    "english": "garden",
+    "korean": "정원",
+    "category": "기타"
+  },
+  {
+    "id": "263",
+    "english": "gas",
+    "korean": "가스/휘발유",
+    "category": "기타"
+  },
+  {
+    "id": "264",
+    "english": "gate",
+    "korean": "문",
+    "category": "기타"
+  },
+  {
+    "id": "265",
+    "english": "gentle",
+    "korean": "온화한",
+    "category": "기타"
+  },
+  {
+    "id": "266",
+    "english": "get",
+    "korean": "얻다",
+    "category": "기타"
+  },
+  {
+    "id": "267",
+    "english": "girl",
+    "korean": "소녀",
+    "category": "기타"
+  },
+  {
+    "id": "268",
+    "english": "give",
+    "korean": "주다",
+    "category": "기타"
+  },
+  {
+    "id": "269",
+    "english": "glad",
+    "korean": "기쁜",
+    "category": "기타"
+  },
+  {
+    "id": "270",
+    "english": "glass",
+    "korean": "유리/컵",
+    "category": "기타"
+  },
+  {
+    "id": "271",
+    "english": "glove",
+    "korean": "장갑",
+    "category": "기타"
+  },
+  {
+    "id": "272",
+    "english": "go",
+    "korean": "가다",
+    "category": "기타"
+  },
+  {
+    "id": "273",
+    "english": "god(god)",
+    "korean": "신/하나님",
+    "category": "기타"
+  },
+  {
+    "id": "274",
+    "english": "gold",
+    "korean": "금",
+    "category": "기타"
+  },
+  {
+    "id": "275",
+    "english": "good",
+    "korean": "좋은",
+    "category": "기타"
+  },
+  {
+    "id": "276",
+    "english": "grandmother",
+    "korean": "할머니",
+    "category": "기타"
+  },
+  {
+    "id": "277",
+    "english": "grape",
+    "korean": "포도",
+    "category": "기타"
+  },
+  {
+    "id": "278",
+    "english": "grass",
+    "korean": "풀/잔디",
+    "category": "기타"
+  },
+  {
+    "id": "279",
+    "english": "gray",
+    "korean": "회색",
+    "category": "기타"
+  },
+  {
+    "id": "280",
+    "english": "great",
+    "korean": "큰",
+    "category": "기타"
+  },
+  {
+    "id": "281",
+    "english": "green",
+    "korean": "녹색",
+    "category": "기타"
+  },
+  {
+    "id": "282",
+    "english": "ground",
+    "korean": "땅/기초",
+    "category": "기타"
+  },
+  {
+    "id": "283",
+    "english": "group",
+    "korean": "단체",
+    "category": "기타"
+  },
+  {
+    "id": "284",
+    "english": "grow",
+    "korean": "성장하다",
+    "category": "기타"
+  },
+  {
+    "id": "285",
+    "english": "guitar",
+    "korean": "기타(악기)",
+    "category": "기타"
+  },
+  {
+    "id": "286",
+    "english": "hair",
+    "korean": "머리카락",
+    "category": "기타"
+  },
+  {
+    "id": "287",
+    "english": "half",
+    "korean": "절반",
+    "category": "기타"
+  },
+  {
+    "id": "288",
+    "english": "hall",
+    "korean": "회관/넓은방",
+    "category": "기타"
+  },
+  {
+    "id": "289",
+    "english": "hamburger",
+    "korean": "햄버거",
+    "category": "기타"
+  },
+  {
+    "id": "290",
+    "english": "hand",
+    "korean": "손",
+    "category": "기타"
+  },
+  {
+    "id": "291",
+    "english": "handle",
+    "korean": "손잡이",
+    "category": "기타"
+  },
+  {
+    "id": "292",
+    "english": "happen",
+    "korean": "발생하다",
+    "category": "기타"
+  },
+  {
+    "id": "293",
+    "english": "happy",
+    "korean": "행복한",
+    "category": "기타"
+  },
+  {
+    "id": "294",
+    "english": "hard",
+    "korean": "단단한/열심히",
+    "category": "기타"
+  },
+  {
+    "id": "295",
+    "english": "hat",
+    "korean": "모자",
+    "category": "기타"
+  },
+  {
+    "id": "296",
+    "english": "hate",
+    "korean": "미워하다",
+    "category": "기타"
+  },
+  {
+    "id": "297",
+    "english": "have",
+    "korean": "가지고있다",
+    "category": "기타"
+  },
+  {
+    "id": "298",
+    "english": "he",
+    "korean": "그/남자",
+    "category": "기타"
+  },
+  {
+    "id": "299",
+    "english": "head",
+    "korean": "머리",
+    "category": "기타"
+  },
+  {
+    "id": "300",
+    "english": "hear",
+    "korean": "듣다",
+    "category": "기타"
+  },
+  {
+    "id": "301",
+    "english": "heart",
+    "korean": "마음/상징",
+    "category": "기타"
+  },
+  {
+    "id": "302",
+    "english": "heavy",
+    "korean": "무거운",
+    "category": "기타"
+  },
+  {
+    "id": "303",
+    "english": "hello",
+    "korean": "여보세요",
+    "category": "기타"
+  },
+  {
+    "id": "304",
+    "english": "help",
+    "korean": "돕다",
+    "category": "기타"
+  },
+  {
+    "id": "305",
+    "english": "hen",
+    "korean": "암닭",
+    "category": "기타"
+  },
+  {
+    "id": "306",
+    "english": "here",
+    "korean": "여기에서",
+    "category": "기타"
+  },
+  {
+    "id": "307",
+    "english": "hi",
+    "korean": "안녕하세요!",
+    "category": "기타"
+  },
+  {
+    "id": "308",
+    "english": "hide",
+    "korean": "숨기다",
+    "category": "기타"
+  },
+  {
+    "id": "309",
+    "english": "high",
+    "korean": "높은",
+    "category": "기타"
+  },
+  {
+    "id": "310",
+    "english": "hiking",
+    "korean": "하이킹/도보여행",
+    "category": "기타"
+  },
+  {
+    "id": "311",
+    "english": "hill",
+    "korean": "언덕",
+    "category": "기타"
+  },
+  {
+    "id": "312",
+    "english": "hit",
+    "korean": "때리다",
+    "category": "기타"
+  },
+  {
+    "id": "313",
+    "english": "hold",
+    "korean": "잡다",
+    "category": "기타"
+  },
+  {
+    "id": "314",
+    "english": "hole",
+    "korean": "구멍",
+    "category": "기타"
+  },
+  {
+    "id": "315",
+    "english": "holiday",
+    "korean": "휴일",
+    "category": "기타"
+  },
+  {
+    "id": "316",
+    "english": "home",
+    "korean": "집",
+    "category": "기타"
+  },
+  {
+    "id": "317",
+    "english": "hope",
+    "korean": "희망",
+    "category": "기타"
+  },
+  {
+    "id": "318",
+    "english": "hose",
+    "korean": "호스",
+    "category": "기타"
+  },
+  {
+    "id": "319",
+    "english": "horse",
+    "korean": "말",
+    "category": "기타"
+  },
+  {
+    "id": "320",
+    "english": "hospital",
+    "korean": "병원",
+    "category": "기타"
+  },
+  {
+    "id": "321",
+    "english": "hot",
+    "korean": "뜨거운",
+    "category": "기타"
+  },
+  {
+    "id": "322",
+    "english": "hotel",
+    "korean": "호텔",
+    "category": "기타"
+  },
+  {
+    "id": "323",
+    "english": "hour",
+    "korean": "시간",
+    "category": "기타"
+  },
+  {
+    "id": "324",
+    "english": "house",
+    "korean": "집",
+    "category": "기타"
+  },
+  {
+    "id": "325",
+    "english": "how",
+    "korean": "어떻게",
+    "category": "기타"
+  },
+  {
+    "id": "326",
+    "english": "hundred",
+    "korean": "백(100)",
+    "category": "기타"
+  },
+  {
+    "id": "327",
+    "english": "hungry",
+    "korean": "배고픈",
+    "category": "기타"
+  },
+  {
+    "id": "328",
+    "english": "hurry",
+    "korean": "서두르다",
+    "category": "기타"
+  },
+  {
+    "id": "329",
+    "english": "hurt",
+    "korean": "다치게하다",
+    "category": "기타"
+  },
+  {
+    "id": "330",
+    "english": "i",
+    "korean": "나",
+    "category": "기타"
+  },
+  {
+    "id": "331",
+    "english": "ice",
+    "korean": "얼음",
+    "category": "기타"
+  },
+  {
+    "id": "332",
+    "english": "idea",
+    "korean": "생각",
+    "category": "기타"
+  },
+  {
+    "id": "333",
+    "english": "if",
+    "korean": "만약",
+    "category": "기타"
+  },
+  {
+    "id": "334",
+    "english": "ill",
+    "korean": "병든",
+    "category": "기타"
+  },
+  {
+    "id": "335",
+    "english": "in",
+    "korean": "~속",
+    "category": "기타"
+  },
+  {
+    "id": "336",
+    "english": "ink",
+    "korean": "잉크",
+    "category": "기타"
+  },
+  {
+    "id": "337",
+    "english": "interest",
+    "korean": "흥미",
+    "category": "기타"
+  },
+  {
+    "id": "338",
+    "english": "into",
+    "korean": "~속으로",
+    "category": "기타"
+  },
+  {
+    "id": "339",
+    "english": "introduce",
+    "korean": "소개하다",
+    "category": "기타"
+  },
+  {
+    "id": "340",
+    "english": "island",
+    "korean": "섬",
+    "category": "기타"
+  },
+  {
+    "id": "341",
+    "english": "it",
+    "korean": "그것",
+    "category": "기타"
+  },
+  {
+    "id": "342",
+    "english": "job",
+    "korean": "직업",
+    "category": "기타"
+  },
+  {
+    "id": "343",
+    "english": "join",
+    "korean": "가입하다",
+    "category": "기타"
+  },
+  {
+    "id": "344",
+    "english": "juice",
+    "korean": "주스",
+    "category": "기타"
+  },
+  {
+    "id": "345",
+    "english": "jump",
+    "korean": "뛰어오르다",
+    "category": "기타"
+  },
+  {
+    "id": "346",
+    "english": "jungle",
+    "korean": "밀림지대",
+    "category": "기타"
+  },
+  {
+    "id": "347",
+    "english": "just",
+    "korean": "오직/겨우",
+    "category": "기타"
+  },
+  {
+    "id": "348",
+    "english": "keep",
+    "korean": "지키다/유지하다",
+    "category": "기타"
+  },
+  {
+    "id": "349",
+    "english": "key",
+    "korean": "열쇠",
+    "category": "기타"
+  },
+  {
+    "id": "350",
+    "english": "kick",
+    "korean": "차다",
+    "category": "기타"
+  },
+  {
+    "id": "351",
+    "english": "kid",
+    "korean": "아이",
+    "category": "기타"
+  },
+  {
+    "id": "352",
+    "english": "kill",
+    "korean": "죽이다",
+    "category": "기타"
+  },
+  {
+    "id": "353",
+    "english": "kind",
+    "korean": "친절한/종류",
+    "category": "기타"
+  },
+  {
+    "id": "354",
+    "english": "king",
+    "korean": "왕",
+    "category": "기타"
+  },
+  {
+    "id": "355",
+    "english": "kitchen",
+    "korean": "부엌",
+    "category": "기타"
+  },
+  {
+    "id": "356",
+    "english": "knee",
+    "korean": "무릎",
+    "category": "기타"
+  },
+  {
+    "id": "357",
+    "english": "knife",
+    "korean": "칼",
+    "category": "기타"
+  },
+  {
+    "id": "358",
+    "english": "knock",
+    "korean": "두드리다",
+    "category": "기타"
+  },
+  {
+    "id": "359",
+    "english": "know",
+    "korean": "알다",
+    "category": "기타"
+  },
+  {
+    "id": "360",
+    "english": "lady",
+    "korean": "숙녀",
+    "category": "기타"
+  },
+  {
+    "id": "361",
+    "english": "lake",
+    "korean": "호수",
+    "category": "기타"
+  },
+  {
+    "id": "362",
+    "english": "lamp",
+    "korean": "등불",
+    "category": "기타"
+  },
+  {
+    "id": "363",
+    "english": "land",
+    "korean": "땅",
+    "category": "기타"
+  },
+  {
+    "id": "364",
+    "english": "large",
+    "korean": "큰/넓은",
+    "category": "기타"
+  },
+  {
+    "id": "365",
+    "english": "last",
+    "korean": "마지막/최근",
+    "category": "기타"
+  },
+  {
+    "id": "366",
+    "english": "late",
+    "korean": "늦은",
+    "category": "기타"
+  },
+  {
+    "id": "367",
+    "english": "laugh",
+    "korean": "웃다",
+    "category": "기타"
+  },
+  {
+    "id": "368",
+    "english": "lead",
+    "korean": "인도하다",
+    "category": "기타"
+  },
+  {
+    "id": "369",
+    "english": "leaf",
+    "korean": "잎",
+    "category": "기타"
+  },
+  {
+    "id": "370",
+    "english": "learn",
+    "korean": "배우다",
+    "category": "기타"
+  },
+  {
+    "id": "371",
+    "english": "leave",
+    "korean": "떠나다",
+    "category": "기타"
+  },
+  {
+    "id": "372",
+    "english": "left",
+    "korean": "왼쪽",
+    "category": "기타"
+  },
+  {
+    "id": "373",
+    "english": "leg",
+    "korean": "다리",
+    "category": "기타"
+  },
+  {
+    "id": "374",
+    "english": "lesson",
+    "korean": "학과",
+    "category": "기타"
+  },
+  {
+    "id": "375",
+    "english": "let",
+    "korean": "허락하다",
+    "category": "기타"
+  },
+  {
+    "id": "376",
+    "english": "letter",
+    "korean": "편지",
+    "category": "기타"
+  },
+  {
+    "id": "377",
+    "english": "library",
+    "korean": "도서관",
+    "category": "기타"
+  },
+  {
+    "id": "378",
+    "english": "lie",
+    "korean": "눕다/거짓말하다",
+    "category": "기타"
+  },
+  {
+    "id": "379",
+    "english": "light",
+    "korean": "빛",
+    "category": "기타"
+  },
+  {
+    "id": "380",
+    "english": "like",
+    "korean": "좋아하다",
+    "category": "기타"
+  },
+  {
+    "id": "381",
+    "english": "line",
+    "korean": "선/줄",
+    "category": "기타"
+  },
+  {
+    "id": "382",
+    "english": "lion",
+    "korean": "사자",
+    "category": "기타"
+  },
+  {
+    "id": "383",
+    "english": "lip",
+    "korean": "입술",
+    "category": "기타"
+  },
+  {
+    "id": "384",
+    "english": "list",
+    "korean": "목록",
+    "category": "기타"
+  },
+  {
+    "id": "385",
+    "english": "listen",
+    "korean": "듣다",
+    "category": "기타"
+  },
+  {
+    "id": "386",
+    "english": "little",
+    "korean": "작은",
+    "category": "기타"
+  },
+  {
+    "id": "387",
+    "english": "live",
+    "korean": "살다/생생한",
+    "category": "기타"
+  },
+  {
+    "id": "388",
+    "english": "long",
+    "korean": "긴",
+    "category": "기타"
+  },
+  {
+    "id": "389",
+    "english": "look",
+    "korean": "바라보다",
+    "category": "기타"
+  },
+  {
+    "id": "390",
+    "english": "lose",
+    "korean": "잃다",
+    "category": "기타"
+  },
+  {
+    "id": "391",
+    "english": "lot",
+    "korean": "많음",
+    "category": "기타"
+  },
+  {
+    "id": "392",
+    "english": "loud",
+    "korean": "소리가 큰",
+    "category": "기타"
+  },
+  {
+    "id": "393",
+    "english": "love",
+    "korean": "사랑하다",
+    "category": "기타"
+  },
+  {
+    "id": "394",
+    "english": "low",
+    "korean": "낮은",
+    "category": "기타"
+  },
+  {
+    "id": "395",
+    "english": "luck",
+    "korean": "행운",
+    "category": "기타"
+  },
+  {
+    "id": "396",
+    "english": "lunch",
+    "korean": "점심식사",
+    "category": "기타"
+  },
+  {
+    "id": "397",
+    "english": "ma'am",
+    "korean": "아주머니",
+    "category": "기타"
+  },
+  {
+    "id": "398",
+    "english": "mad",
+    "korean": "미친",
+    "category": "기타"
+  },
+  {
+    "id": "399",
+    "english": "mail",
+    "korean": "우편",
+    "category": "기타"
+  },
+  {
+    "id": "400",
+    "english": "make",
+    "korean": "만들다",
+    "category": "기타"
+  },
+  {
+    "id": "401",
+    "english": "man",
+    "korean": "사람/남자",
+    "category": "기타"
+  },
+  {
+    "id": "402",
+    "english": "many",
+    "korean": "많은",
+    "category": "기타"
+  },
+  {
+    "id": "403",
+    "english": "map",
+    "korean": "지도",
+    "category": "기타"
+  },
+  {
+    "id": "404",
+    "english": "march",
+    "korean": "행진/3월",
+    "category": "기타"
+  },
+  {
+    "id": "405",
+    "english": "market",
+    "korean": "상점",
+    "category": "기타"
+  },
+  {
+    "id": "406",
+    "english": "marry",
+    "korean": "결혼하다",
+    "category": "기타"
+  },
+  {
+    "id": "407",
+    "english": "matter",
+    "korean": "문제",
+    "category": "기타"
+  },
+  {
+    "id": "408",
+    "english": "may",
+    "korean": "~해도좋다/5월",
+    "category": "기타"
+  },
+  {
+    "id": "409",
+    "english": "meat",
+    "korean": "고기",
+    "category": "기타"
+  },
+  {
+    "id": "410",
+    "english": "medal",
+    "korean": "메달",
+    "category": "기타"
+  },
+  {
+    "id": "411",
+    "english": "meet",
+    "korean": "만나다",
+    "category": "기타"
+  },
+  {
+    "id": "412",
+    "english": "melon",
+    "korean": "멜론",
+    "category": "기타"
+  },
+  {
+    "id": "413",
+    "english": "meter",
+    "korean": "미터",
+    "category": "기타"
+  },
+  {
+    "id": "414",
+    "english": "middle",
+    "korean": "한가운데",
+    "category": "기타"
+  },
+  {
+    "id": "415",
+    "english": "milk",
+    "korean": "우유",
+    "category": "기타"
+  },
+  {
+    "id": "416",
+    "english": "million",
+    "korean": "100만",
+    "category": "기타"
+  },
+  {
+    "id": "417",
+    "english": "minute",
+    "korean": "분/순간",
+    "category": "기타"
+  },
+  {
+    "id": "418",
+    "english": "mirror",
+    "korean": "거울",
+    "category": "기타"
+  },
+  {
+    "id": "419",
+    "english": "miss",
+    "korean": "~양/호칭",
+    "category": "기타"
+  },
+  {
+    "id": "420",
+    "english": "model",
+    "korean": "모형",
+    "category": "기타"
+  },
+  {
+    "id": "421",
+    "english": "mom(my)",
+    "korean": "엄마",
+    "category": "기타"
+  },
+  {
+    "id": "422",
+    "english": "money",
+    "korean": "돈",
+    "category": "기타"
+  },
+  {
+    "id": "423",
+    "english": "monkey",
+    "korean": "원숭이",
+    "category": "기타"
+  },
+  {
+    "id": "424",
+    "english": "month",
+    "korean": "달/개월",
+    "category": "기타"
+  },
+  {
+    "id": "425",
+    "english": "moon",
+    "korean": "달",
+    "category": "기타"
+  },
+  {
+    "id": "426",
+    "english": "morning",
+    "korean": "아침",
+    "category": "기타"
+  },
+  {
+    "id": "427",
+    "english": "mother",
+    "korean": "어머니",
+    "category": "기타"
+  },
+  {
+    "id": "428",
+    "english": "mountain",
+    "korean": "산",
+    "category": "기타"
+  },
+  {
+    "id": "429",
+    "english": "mouth",
+    "korean": "입",
+    "category": "기타"
+  },
+  {
+    "id": "430",
+    "english": "move",
+    "korean": "움직이다",
+    "category": "기타"
+  },
+  {
+    "id": "431",
+    "english": "movie",
+    "korean": "영화",
+    "category": "기타"
+  },
+  {
+    "id": "432",
+    "english": "mr.",
+    "korean": "~씨",
+    "category": "기타"
+  },
+  {
+    "id": "433",
+    "english": "mrs.",
+    "korean": "~여사",
+    "category": "기타"
+  },
+  {
+    "id": "434",
+    "english": "much",
+    "korean": "많은",
+    "category": "기타"
+  },
+  {
+    "id": "435",
+    "english": "music",
+    "korean": "음악",
+    "category": "기타"
+  },
+  {
+    "id": "436",
+    "english": "must",
+    "korean": "~해야한다",
+    "category": "기타"
+  },
+  {
+    "id": "437",
+    "english": "name",
+    "korean": "이름",
+    "category": "기타"
+  },
+  {
+    "id": "438",
+    "english": "narrow",
+    "korean": "좁은",
+    "category": "기타"
+  },
+  {
+    "id": "439",
+    "english": "near",
+    "korean": "가까운",
+    "category": "기타"
+  },
+  {
+    "id": "440",
+    "english": "neck",
+    "korean": "목",
+    "category": "기타"
+  },
+  {
+    "id": "441",
+    "english": "need",
+    "korean": "필요하다",
+    "category": "기타"
+  },
+  {
+    "id": "442",
+    "english": "never",
+    "korean": "결코~않다",
+    "category": "기타"
+  },
+  {
+    "id": "443",
+    "english": "new",
+    "korean": "새로운",
+    "category": "기타"
+  },
+  {
+    "id": "444",
+    "english": "news",
+    "korean": "뉴스",
+    "category": "기타"
+  },
+  {
+    "id": "445",
+    "english": "next",
+    "korean": "다음의",
+    "category": "기타"
+  },
+  {
+    "id": "446",
+    "english": "nice",
+    "korean": "좋은",
+    "category": "기타"
+  },
+  {
+    "id": "447",
+    "english": "night",
+    "korean": "밤",
+    "category": "기타"
+  },
+  {
+    "id": "448",
+    "english": "no",
+    "korean": "아니다/없다",
+    "category": "기타"
+  },
+  {
+    "id": "449",
+    "english": "noise",
+    "korean": "소음",
+    "category": "기타"
+  },
+  {
+    "id": "450",
+    "english": "north",
+    "korean": "북쪽",
+    "category": "기타"
+  },
+  {
+    "id": "451",
+    "english": "nose",
+    "korean": "코",
+    "category": "기타"
+  },
+  {
+    "id": "452",
+    "english": "not",
+    "korean": "아니다",
+    "category": "기타"
+  },
+  {
+    "id": "453",
+    "english": "note",
+    "korean": "공책",
+    "category": "기타"
+  },
+  {
+    "id": "454",
+    "english": "now",
+    "korean": "지금",
+    "category": "기타"
+  },
+  {
+    "id": "455",
+    "english": "number",
+    "korean": "숫자",
+    "category": "기타"
+  },
+  {
+    "id": "456",
+    "english": "nurse",
+    "korean": "간호원",
+    "category": "기타"
+  },
+  {
+    "id": "457",
+    "english": "o'clock",
+    "korean": "~시 정각",
+    "category": "기타"
+  },
+  {
+    "id": "458",
+    "english": "of",
+    "korean": "~의",
+    "category": "기타"
+  },
+  {
+    "id": "459",
+    "english": "off",
+    "korean": "떨어진/끄다",
+    "category": "기타"
+  },
+  {
+    "id": "460",
+    "english": "office",
+    "korean": "사무실",
+    "category": "기타"
+  },
+  {
+    "id": "461",
+    "english": "often",
+    "korean": "흔히/종종",
+    "category": "기타"
+  },
+  {
+    "id": "462",
+    "english": "oh",
+    "korean": "오!",
+    "category": "기타"
+  },
+  {
+    "id": "463",
+    "english": "oil",
+    "korean": "기름",
+    "category": "기타"
+  },
+  {
+    "id": "464",
+    "english": "okay(ok)",
+    "korean": "좋아",
+    "category": "기타"
+  },
+  {
+    "id": "465",
+    "english": "old",
+    "korean": "늙은",
+    "category": "기타"
+  },
+  {
+    "id": "466",
+    "english": "on",
+    "korean": "~위에",
+    "category": "기타"
+  },
+  {
+    "id": "467",
+    "english": "once",
+    "korean": "한번",
+    "category": "기타"
+  },
+  {
+    "id": "468",
+    "english": "only",
+    "korean": "오직",
+    "category": "기타"
+  },
+  {
+    "id": "469",
+    "english": "open",
+    "korean": "열린",
+    "category": "기타"
+  },
+  {
+    "id": "470",
+    "english": "or",
+    "korean": "또는",
+    "category": "기타"
+  },
+  {
+    "id": "471",
+    "english": "orange",
+    "korean": "오렌지",
+    "category": "기타"
+  },
+  {
+    "id": "472",
+    "english": "other",
+    "korean": "그밖의",
+    "category": "기타"
+  },
+  {
+    "id": "473",
+    "english": "out",
+    "korean": "밖에",
+    "category": "기타"
+  },
+  {
+    "id": "474",
+    "english": "over",
+    "korean": "~위쪽에",
+    "category": "기타"
+  },
+  {
+    "id": "475",
+    "english": "page",
+    "korean": "쪽",
+    "category": "기타"
+  },
+  {
+    "id": "476",
+    "english": "paint",
+    "korean": "칠하다",
+    "category": "기타"
+  },
+  {
+    "id": "477",
+    "english": "pair",
+    "korean": "짝",
+    "category": "기타"
+  },
+  {
+    "id": "478",
+    "english": "pants",
+    "korean": "바지",
+    "category": "기타"
+  },
+  {
+    "id": "479",
+    "english": "paper",
+    "korean": "종이",
+    "category": "기타"
+  },
+  {
+    "id": "480",
+    "english": "pardon",
+    "korean": "용서하다",
+    "category": "기타"
+  },
+  {
+    "id": "481",
+    "english": "parent",
+    "korean": "부모",
+    "category": "기타"
+  },
+  {
+    "id": "482",
+    "english": "park",
+    "korean": "공원",
+    "category": "기타"
+  },
+  {
+    "id": "483",
+    "english": "party",
+    "korean": "파티",
+    "category": "기타"
+  },
+  {
+    "id": "484",
+    "english": "pass",
+    "korean": "통과하다",
+    "category": "기타"
+  },
+  {
+    "id": "485",
+    "english": "pay",
+    "korean": "지불하다",
+    "category": "기타"
+  },
+  {
+    "id": "486",
+    "english": "peace",
+    "korean": "평화",
+    "category": "기타"
+  },
+  {
+    "id": "487",
+    "english": "pear",
+    "korean": "배",
+    "category": "기타"
+  },
+  {
+    "id": "488",
+    "english": "pen",
+    "korean": "펜/만년필",
+    "category": "기타"
+  },
+  {
+    "id": "489",
+    "english": "pencil",
+    "korean": "연필",
+    "category": "기타"
+  },
+  {
+    "id": "490",
+    "english": "people",
+    "korean": "사람",
+    "category": "기타"
+  },
+  {
+    "id": "491",
+    "english": "piano",
+    "korean": "피아노",
+    "category": "기타"
+  },
+  {
+    "id": "492",
+    "english": "pick",
+    "korean": "따다/골라내다",
+    "category": "기타"
+  },
+  {
+    "id": "493",
+    "english": "picnic",
+    "korean": "소풍",
+    "category": "기타"
+  },
+  {
+    "id": "494",
+    "english": "picture",
+    "korean": "그림",
+    "category": "기타"
+  },
+  {
+    "id": "495",
+    "english": "piece",
+    "korean": "조각",
+    "category": "기타"
+  },
+  {
+    "id": "496",
+    "english": "pig",
+    "korean": "돼지",
+    "category": "기타"
+  },
+  {
+    "id": "497",
+    "english": "pilot",
+    "korean": "조종사",
+    "category": "기타"
+  },
+  {
+    "id": "498",
+    "english": "pin",
+    "korean": "핀",
+    "category": "기타"
+  },
+  {
+    "id": "499",
+    "english": "pine",
+    "korean": "소나무",
+    "category": "기타"
+  },
+  {
+    "id": "500",
+    "english": "pink",
+    "korean": "분홍",
+    "category": "기타"
+  },
+  {
+    "id": "501",
+    "english": "pipe",
+    "korean": "파이프/판",
+    "category": "기타"
+  },
+  {
+    "id": "502",
+    "english": "place",
+    "korean": "장소",
+    "category": "기타"
+  },
+  {
+    "id": "503",
+    "english": "plan",
+    "korean": "계획",
+    "category": "기타"
+  },
+  {
+    "id": "504",
+    "english": "plane",
+    "korean": "비행기",
+    "category": "기타"
+  },
+  {
+    "id": "505",
+    "english": "plant",
+    "korean": "식물",
+    "category": "기타"
+  },
+  {
+    "id": "506",
+    "english": "play",
+    "korean": "놀다",
+    "category": "기타"
+  },
+  {
+    "id": "507",
+    "english": "please",
+    "korean": "기쁘게하다/제발",
+    "category": "기타"
+  },
+  {
+    "id": "508",
+    "english": "pocket",
+    "korean": "주머니",
+    "category": "기타"
+  },
+  {
+    "id": "509",
+    "english": "point",
+    "korean": "점수/요점",
+    "category": "기타"
+  },
+  {
+    "id": "510",
+    "english": "police",
+    "korean": "경찰",
+    "category": "기타"
+  },
+  {
+    "id": "511",
+    "english": "pool",
+    "korean": "웅덩이",
+    "category": "기타"
+  },
+  {
+    "id": "512",
+    "english": "poor",
+    "korean": "가난한",
+    "category": "기타"
+  },
+  {
+    "id": "513",
+    "english": "post",
+    "korean": "기둥/우편",
+    "category": "기타"
+  },
+  {
+    "id": "514",
+    "english": "poster",
+    "korean": "포스터",
+    "category": "기타"
+  },
+  {
+    "id": "515",
+    "english": "postato",
+    "korean": "감자",
+    "category": "기타"
+  },
+  {
+    "id": "516",
+    "english": "practice",
+    "korean": "연습/습관",
+    "category": "기타"
+  },
+  {
+    "id": "517",
+    "english": "present",
+    "korean": "현재/선물",
+    "category": "기타"
+  },
+  {
+    "id": "518",
+    "english": "pretty",
+    "korean": "예쁜",
+    "category": "기타"
+  },
+  {
+    "id": "519",
+    "english": "print",
+    "korean": "인쇄하다",
+    "category": "기타"
+  },
+  {
+    "id": "520",
+    "english": "problem",
+    "korean": "문제",
+    "category": "기타"
+  },
+  {
+    "id": "521",
+    "english": "pull",
+    "korean": "끌다",
+    "category": "기타"
+  },
+  {
+    "id": "522",
+    "english": "push",
+    "korean": "밀다",
+    "category": "기타"
+  },
+  {
+    "id": "523",
+    "english": "put",
+    "korean": "놓다",
+    "category": "기타"
+  },
+  {
+    "id": "524",
+    "english": "queen",
+    "korean": "여왕",
+    "category": "기타"
+  },
+  {
+    "id": "525",
+    "english": "question",
+    "korean": "질문",
+    "category": "기타"
+  },
+  {
+    "id": "526",
+    "english": "quick",
+    "korean": "빠른",
+    "category": "기타"
+  },
+  {
+    "id": "527",
+    "english": "quiet",
+    "korean": "조용한",
+    "category": "기타"
+  },
+  {
+    "id": "528",
+    "english": "radio",
+    "korean": "라디오",
+    "category": "기타"
+  },
+  {
+    "id": "529",
+    "english": "rain",
+    "korean": "비",
+    "category": "기타"
+  },
+  {
+    "id": "530",
+    "english": "rainbow",
+    "korean": "무지개",
+    "category": "기타"
+  },
+  {
+    "id": "531",
+    "english": "read",
+    "korean": "읽다",
+    "category": "기타"
+  },
+  {
+    "id": "532",
+    "english": "ready",
+    "korean": "준비가 된",
+    "category": "기타"
+  },
+  {
+    "id": "533",
+    "english": "real",
+    "korean": "실제하는",
+    "category": "기타"
+  },
+  {
+    "id": "534",
+    "english": "record",
+    "korean": "기록하다",
+    "category": "기타"
+  },
+  {
+    "id": "535",
+    "english": "red",
+    "korean": "빨강",
+    "category": "기타"
+  },
+  {
+    "id": "536",
+    "english": "remember",
+    "korean": "기억하다",
+    "category": "기타"
+  },
+  {
+    "id": "537",
+    "english": "repeat",
+    "korean": "반복하다",
+    "category": "기타"
+  },
+  {
+    "id": "538",
+    "english": "rest",
+    "korean": "휴식",
+    "category": "기타"
+  },
+  {
+    "id": "539",
+    "english": "restaurant",
+    "korean": "식당",
+    "category": "기타"
+  },
+  {
+    "id": "540",
+    "english": "return",
+    "korean": "되돌아가다",
+    "category": "기타"
+  },
+  {
+    "id": "541",
+    "english": "ribbon",
+    "korean": "리본",
+    "category": "기타"
+  },
+  {
+    "id": "542",
+    "english": "rice",
+    "korean": "쌀",
+    "category": "기타"
+  },
+  {
+    "id": "543",
+    "english": "rich",
+    "korean": "부유한",
+    "category": "기타"
+  },
+  {
+    "id": "544",
+    "english": "ride",
+    "korean": "타다",
+    "category": "기타"
+  },
+  {
+    "id": "545",
+    "english": "right",
+    "korean": "오른쪽/옳은",
+    "category": "기타"
+  },
+  {
+    "id": "546",
+    "english": "ring",
+    "korean": "반지/고리",
+    "category": "기타"
+  },
+  {
+    "id": "547",
+    "english": "river",
+    "korean": "강",
+    "category": "기타"
+  },
+  {
+    "id": "548",
+    "english": "road",
+    "korean": "길",
+    "category": "기타"
+  },
+  {
+    "id": "549",
+    "english": "robot",
+    "korean": "로보트",
+    "category": "기타"
+  },
+  {
+    "id": "550",
+    "english": "rock",
+    "korean": "바위",
+    "category": "기타"
+  },
+  {
+    "id": "551",
+    "english": "rocket",
+    "korean": "로켓",
+    "category": "기타"
+  },
+  {
+    "id": "552",
+    "english": "roll",
+    "korean": "구르다",
+    "category": "기타"
+  },
+  {
+    "id": "553",
+    "english": "roof",
+    "korean": "지붕",
+    "category": "기타"
+  },
+  {
+    "id": "554",
+    "english": "room",
+    "korean": "방",
+    "category": "기타"
+  },
+  {
+    "id": "555",
+    "english": "rose",
+    "korean": "장미",
+    "category": "기타"
+  },
+  {
+    "id": "556",
+    "english": "round",
+    "korean": "둥근",
+    "category": "기타"
+  },
+  {
+    "id": "557",
+    "english": "ruler",
+    "korean": "자",
+    "category": "기타"
+  },
+  {
+    "id": "558",
+    "english": "run",
+    "korean": "달리다",
+    "category": "기타"
+  },
+  {
+    "id": "559",
+    "english": "sad",
+    "korean": "슬픈",
+    "category": "기타"
+  },
+  {
+    "id": "560",
+    "english": "safe",
+    "korean": "안전한",
+    "category": "기타"
+  },
+  {
+    "id": "561",
+    "english": "salt",
+    "korean": "소금",
+    "category": "기타"
+  },
+  {
+    "id": "562",
+    "english": "salad",
+    "korean": "샐러드",
+    "category": "기타"
+  },
+  {
+    "id": "563",
+    "english": "same",
+    "korean": "같은",
+    "category": "기타"
+  },
+  {
+    "id": "564",
+    "english": "sand",
+    "korean": "모래",
+    "category": "기타"
+  },
+  {
+    "id": "565",
+    "english": "say",
+    "korean": "말하다",
+    "category": "기타"
+  },
+  {
+    "id": "566",
+    "english": "school",
+    "korean": "학교",
+    "category": "기타"
+  },
+  {
+    "id": "567",
+    "english": "score",
+    "korean": "점수",
+    "category": "기타"
+  },
+  {
+    "id": "568",
+    "english": "sea",
+    "korean": "바다",
+    "category": "기타"
+  },
+  {
+    "id": "569",
+    "english": "season",
+    "korean": "계절",
+    "category": "기타"
+  },
+  {
+    "id": "570",
+    "english": "seat",
+    "korean": "의자/좌석",
+    "category": "기타"
+  },
+  {
+    "id": "571",
+    "english": "see",
+    "korean": "보다",
+    "category": "기타"
+  },
+  {
+    "id": "572",
+    "english": "sell",
+    "korean": "팔다",
+    "category": "기타"
+  },
+  {
+    "id": "573",
+    "english": "send",
+    "korean": "보내다",
+    "category": "기타"
+  },
+  {
+    "id": "574",
+    "english": "service",
+    "korean": "봉사하다",
+    "category": "기타"
+  },
+  {
+    "id": "575",
+    "english": "set",
+    "korean": "놓다",
+    "category": "기타"
+  },
+  {
+    "id": "576",
+    "english": "shall",
+    "korean": "~일것이다",
+    "category": "기타"
+  },
+  {
+    "id": "577",
+    "english": "shape",
+    "korean": "모양",
+    "category": "기타"
+  },
+  {
+    "id": "578",
+    "english": "she",
+    "korean": "그녀",
+    "category": "기타"
+  },
+  {
+    "id": "579",
+    "english": "sheep",
+    "korean": "양",
+    "category": "기타"
+  },
+  {
+    "id": "580",
+    "english": "sheet",
+    "korean": "시트/한장",
+    "category": "기타"
+  },
+  {
+    "id": "581",
+    "english": "ship",
+    "korean": "배",
+    "category": "기타"
+  },
+  {
+    "id": "582",
+    "english": "shirt",
+    "korean": "셔츠",
+    "category": "기타"
+  },
+  {
+    "id": "583",
+    "english": "shoe",
+    "korean": "구두",
+    "category": "기타"
+  },
+  {
+    "id": "584",
+    "english": "shoot",
+    "korean": "쏘다",
+    "category": "기타"
+  },
+  {
+    "id": "585",
+    "english": "shop",
+    "korean": "가게",
+    "category": "기타"
+  },
+  {
+    "id": "586",
+    "english": "short",
+    "korean": "짧은",
+    "category": "기타"
+  },
+  {
+    "id": "587",
+    "english": "shoulder",
+    "korean": "어깨",
+    "category": "기타"
+  },
+  {
+    "id": "588",
+    "english": "shout",
+    "korean": "외치다",
+    "category": "기타"
+  },
+  {
+    "id": "589",
+    "english": "show",
+    "korean": "보이다",
+    "category": "기타"
+  },
+  {
+    "id": "590",
+    "english": "shower",
+    "korean": "소나기/샤워",
+    "category": "기타"
+  },
+  {
+    "id": "591",
+    "english": "shut",
+    "korean": "닫다",
+    "category": "기타"
+  },
+  {
+    "id": "592",
+    "english": "sick",
+    "korean": "아픈",
+    "category": "기타"
+  },
+  {
+    "id": "593",
+    "english": "side",
+    "korean": "옆/측면",
+    "category": "기타"
+  },
+  {
+    "id": "594",
+    "english": "sign",
+    "korean": "기호/신호",
+    "category": "기타"
+  },
+  {
+    "id": "595",
+    "english": "silver",
+    "korean": "은",
+    "category": "기타"
+  },
+  {
+    "id": "596",
+    "english": "sing",
+    "korean": "노래하다",
+    "category": "기타"
+  },
+  {
+    "id": "597",
+    "english": "sir",
+    "korean": "~님/~씨",
+    "category": "기타"
+  },
+  {
+    "id": "598",
+    "english": "sister",
+    "korean": "자매",
+    "category": "기타"
+  },
+  {
+    "id": "599",
+    "english": "sit",
+    "korean": "앉다",
+    "category": "기타"
+  },
+  {
+    "id": "600",
+    "english": "size",
+    "korean": "크기",
+    "category": "기타"
+  },
+  {
+    "id": "601",
+    "english": "skate",
+    "korean": "스케이트",
+    "category": "기타"
+  },
+  {
+    "id": "602",
+    "english": "skirt",
+    "korean": "치마",
+    "category": "기타"
+  },
+  {
+    "id": "603",
+    "english": "sky",
+    "korean": "하늘",
+    "category": "기타"
+  },
+  {
+    "id": "604",
+    "english": "sleep",
+    "korean": "잠자다",
+    "category": "기타"
+  },
+  {
+    "id": "605",
+    "english": "slide",
+    "korean": "미끄러지다",
+    "category": "기타"
+  },
+  {
+    "id": "606",
+    "english": "slow",
+    "korean": "느린",
+    "category": "기타"
+  },
+  {
+    "id": "607",
+    "english": "small",
+    "korean": "작은",
+    "category": "기타"
+  },
+  {
+    "id": "608",
+    "english": "smell",
+    "korean": "냄새나다",
+    "category": "기타"
+  },
+  {
+    "id": "609",
+    "english": "smile",
+    "korean": "웃다",
+    "category": "기타"
+  },
+  {
+    "id": "610",
+    "english": "smoke",
+    "korean": "연기",
+    "category": "기타"
+  },
+  {
+    "id": "611",
+    "english": "snow",
+    "korean": "눈",
+    "category": "기타"
+  },
+  {
+    "id": "612",
+    "english": "so",
+    "korean": "그와같은",
+    "category": "기타"
+  },
+  {
+    "id": "613",
+    "english": "soap",
+    "korean": "비누",
+    "category": "기타"
+  },
+  {
+    "id": "614",
+    "english": "soccer",
+    "korean": "축구",
+    "category": "기타"
+  },
+  {
+    "id": "615",
+    "english": "sock",
+    "korean": "양말",
+    "category": "기타"
+  },
+  {
+    "id": "616",
+    "english": "soft",
+    "korean": "부드러운",
+    "category": "기타"
+  },
+  {
+    "id": "617",
+    "english": "some",
+    "korean": "약간의",
+    "category": "기타"
+  },
+  {
+    "id": "618",
+    "english": "son",
+    "korean": "아들",
+    "category": "기타"
+  },
+  {
+    "id": "619",
+    "english": "song",
+    "korean": "노래",
+    "category": "기타"
+  },
+  {
+    "id": "620",
+    "english": "soon",
+    "korean": "곧",
+    "category": "기타"
+  },
+  {
+    "id": "621",
+    "english": "sorry",
+    "korean": "슬픈/유감의",
+    "category": "기타"
+  },
+  {
+    "id": "622",
+    "english": "sound",
+    "korean": "소리",
+    "category": "기타"
+  },
+  {
+    "id": "623",
+    "english": "soup",
+    "korean": "스프",
+    "category": "기타"
+  },
+  {
+    "id": "624",
+    "english": "south",
+    "korean": "남쪽",
+    "category": "기타"
+  },
+  {
+    "id": "625",
+    "english": "space",
+    "korean": "공간/우주",
+    "category": "기타"
+  },
+  {
+    "id": "626",
+    "english": "speak",
+    "korean": "이야기하다",
+    "category": "기타"
+  },
+  {
+    "id": "627",
+    "english": "speed",
+    "korean": "속력",
+    "category": "기타"
+  },
+  {
+    "id": "628",
+    "english": "spell",
+    "korean": "철자",
+    "category": "기타"
+  },
+  {
+    "id": "629",
+    "english": "spend",
+    "korean": "낭비하다",
+    "category": "기타"
+  },
+  {
+    "id": "630",
+    "english": "spoon",
+    "korean": "숟가락",
+    "category": "기타"
+  },
+  {
+    "id": "631",
+    "english": "sport",
+    "korean": "운동경기",
+    "category": "기타"
+  },
+  {
+    "id": "632",
+    "english": "spring",
+    "korean": "봄/용수철",
+    "category": "기타"
+  },
+  {
+    "id": "633",
+    "english": "square",
+    "korean": "정사각형",
+    "category": "기타"
+  },
+  {
+    "id": "634",
+    "english": "stairs",
+    "korean": "계단/사닥다리",
+    "category": "기타"
+  },
+  {
+    "id": "635",
+    "english": "stamp",
+    "korean": "우편",
+    "category": "기타"
+  },
+  {
+    "id": "636",
+    "english": "stand",
+    "korean": "서다",
+    "category": "기타"
+  },
+  {
+    "id": "637",
+    "english": "star",
+    "korean": "별",
+    "category": "기타"
+  },
+  {
+    "id": "638",
+    "english": "start",
+    "korean": "출발하다",
+    "category": "기타"
+  },
+  {
+    "id": "639",
+    "english": "station",
+    "korean": "정거장",
+    "category": "기타"
+  },
+  {
+    "id": "640",
+    "english": "stay",
+    "korean": "머물다",
+    "category": "기타"
+  },
+  {
+    "id": "641",
+    "english": "steam",
+    "korean": "증기",
+    "category": "기타"
+  },
+  {
+    "id": "642",
+    "english": "step",
+    "korean": "한걸음",
+    "category": "기타"
+  },
+  {
+    "id": "643",
+    "english": "stick",
+    "korean": "막대기",
+    "category": "기타"
+  },
+  {
+    "id": "644",
+    "english": "stone",
+    "korean": "돌멩이",
+    "category": "기타"
+  },
+  {
+    "id": "645",
+    "english": "stop",
+    "korean": "멈추다",
+    "category": "기타"
+  },
+  {
+    "id": "646",
+    "english": "store",
+    "korean": "가게",
+    "category": "기타"
+  },
+  {
+    "id": "647",
+    "english": "storm",
+    "korean": "폭풍우",
+    "category": "기타"
+  },
+  {
+    "id": "648",
+    "english": "story",
+    "korean": "이야기",
+    "category": "기타"
+  },
+  {
+    "id": "649",
+    "english": "stove",
+    "korean": "스토브/난로",
+    "category": "기타"
+  },
+  {
+    "id": "650",
+    "english": "straight",
+    "korean": "곧은",
+    "category": "기타"
+  },
+  {
+    "id": "651",
+    "english": "strange",
+    "korean": "이상한/낯선",
+    "category": "기타"
+  },
+  {
+    "id": "652",
+    "english": "strawberry",
+    "korean": "딸기",
+    "category": "기타"
+  },
+  {
+    "id": "653",
+    "english": "street",
+    "korean": "거리",
+    "category": "기타"
+  },
+  {
+    "id": "654",
+    "english": "strike",
+    "korean": "치다",
+    "category": "기타"
+  },
+  {
+    "id": "655",
+    "english": "strong",
+    "korean": "강한",
+    "category": "기타"
+  },
+  {
+    "id": "656",
+    "english": "student",
+    "korean": "학생",
+    "category": "기타"
+  },
+  {
+    "id": "657",
+    "english": "study",
+    "korean": "공부하다",
+    "category": "기타"
+  },
+  {
+    "id": "658",
+    "english": "stupid",
+    "korean": "어리석은",
+    "category": "기타"
+  },
+  {
+    "id": "659",
+    "english": "subway",
+    "korean": "지하철",
+    "category": "기타"
+  },
+  {
+    "id": "660",
+    "english": "sugar",
+    "korean": "설탕",
+    "category": "기타"
+  },
+  {
+    "id": "661",
+    "english": "summer",
+    "korean": "여름",
+    "category": "기타"
+  },
+  {
+    "id": "662",
+    "english": "sun",
+    "korean": "태양",
+    "category": "기타"
+  },
+  {
+    "id": "663",
+    "english": "supermarket",
+    "korean": "슈퍼마켓",
+    "category": "기타"
+  },
+  {
+    "id": "664",
+    "english": "supper",
+    "korean": "저녁식사",
+    "category": "기타"
+  },
+  {
+    "id": "665",
+    "english": "sure",
+    "korean": "확실한",
+    "category": "기타"
+  },
+  {
+    "id": "666",
+    "english": "surprise",
+    "korean": "놀라운",
+    "category": "기타"
+  },
+  {
+    "id": "667",
+    "english": "sweater",
+    "korean": "스웨터",
+    "category": "기타"
+  },
+  {
+    "id": "668",
+    "english": "sweet",
+    "korean": "달콤한",
+    "category": "기타"
+  },
+  {
+    "id": "669",
+    "english": "swim",
+    "korean": "수영",
+    "category": "기타"
+  },
+  {
+    "id": "670",
+    "english": "swing",
+    "korean": "흔들리다",
+    "category": "기타"
+  },
+  {
+    "id": "671",
+    "english": "switch",
+    "korean": "스위치",
+    "category": "기타"
+  },
+  {
+    "id": "672",
+    "english": "table",
+    "korean": "식탁/탁자",
+    "category": "기타"
+  },
+  {
+    "id": "673",
+    "english": "take",
+    "korean": "잡다/가져가다",
+    "category": "기타"
+  },
+  {
+    "id": "674",
+    "english": "talk",
+    "korean": "말하다",
+    "category": "기타"
+  },
+  {
+    "id": "675",
+    "english": "tall",
+    "korean": "키가 큰",
+    "category": "기타"
+  },
+  {
+    "id": "676",
+    "english": "tape",
+    "korean": "테이프",
+    "category": "기타"
+  },
+  {
+    "id": "677",
+    "english": "taste",
+    "korean": "맛보다",
+    "category": "기타"
+  },
+  {
+    "id": "678",
+    "english": "taxi",
+    "korean": "택시",
+    "category": "기타"
+  },
+  {
+    "id": "679",
+    "english": "tea",
+    "korean": "차",
+    "category": "기타"
+  },
+  {
+    "id": "680",
+    "english": "teach",
+    "korean": "가르치다",
+    "category": "기타"
+  },
+  {
+    "id": "681",
+    "english": "team",
+    "korean": "팀",
+    "category": "기타"
+  },
+  {
+    "id": "682",
+    "english": "telephone",
+    "korean": "전화기",
+    "category": "기타"
+  },
+  {
+    "id": "683",
+    "english": "television",
+    "korean": "텔레비전",
+    "category": "기타"
+  },
+  {
+    "id": "684",
+    "english": "tell",
+    "korean": "이야기하다",
+    "category": "기타"
+  },
+  {
+    "id": "685",
+    "english": "temple",
+    "korean": "절",
+    "category": "기타"
+  },
+  {
+    "id": "686",
+    "english": "tennis",
+    "korean": "테니스",
+    "category": "기타"
+  },
+  {
+    "id": "687",
+    "english": "test",
+    "korean": "시험",
+    "category": "기타"
+  },
+  {
+    "id": "688",
+    "english": "than",
+    "korean": "~보다(도)",
+    "category": "기타"
+  },
+  {
+    "id": "689",
+    "english": "thank",
+    "korean": "감사하다",
+    "category": "기타"
+  },
+  {
+    "id": "690",
+    "english": "that",
+    "korean": "그것",
+    "category": "기타"
+  },
+  {
+    "id": "691",
+    "english": "the",
+    "korean": "그(정관사)",
+    "category": "기타"
+  },
+  {
+    "id": "692",
+    "english": "then",
+    "korean": "그때",
+    "category": "기타"
+  },
+  {
+    "id": "693",
+    "english": "there",
+    "korean": "그곳에",
+    "category": "기타"
+  },
+  {
+    "id": "694",
+    "english": "they",
+    "korean": "그들",
+    "category": "기타"
+  },
+  {
+    "id": "695",
+    "english": "thick",
+    "korean": "두꺼운",
+    "category": "기타"
+  },
+  {
+    "id": "696",
+    "english": "thin",
+    "korean": "얇은",
+    "category": "기타"
+  },
+  {
+    "id": "697",
+    "english": "thing",
+    "korean": "사물",
+    "category": "기타"
+  },
+  {
+    "id": "698",
+    "english": "think",
+    "korean": "생각하다",
+    "category": "기타"
+  },
+  {
+    "id": "699",
+    "english": "thirsty",
+    "korean": "목마른/갈망",
+    "category": "기타"
+  },
+  {
+    "id": "700",
+    "english": "this",
+    "korean": "이것",
+    "category": "기타"
+  },
+  {
+    "id": "701",
+    "english": "thousand",
+    "korean": "천(1000)",
+    "category": "기타"
+  },
+  {
+    "id": "702",
+    "english": "through",
+    "korean": "통해서",
+    "category": "기타"
+  },
+  {
+    "id": "703",
+    "english": "throw",
+    "korean": "던지다",
+    "category": "기타"
+  },
+  {
+    "id": "704",
+    "english": "ticket",
+    "korean": "표",
+    "category": "기타"
+  },
+  {
+    "id": "705",
+    "english": "tie",
+    "korean": "매다",
+    "category": "기타"
+  },
+  {
+    "id": "706",
+    "english": "tiger",
+    "korean": "호랑이",
+    "category": "기타"
+  },
+  {
+    "id": "707",
+    "english": "till",
+    "korean": "~까지",
+    "category": "기타"
+  },
+  {
+    "id": "708",
+    "english": "time",
+    "korean": "시간",
+    "category": "기타"
+  },
+  {
+    "id": "709",
+    "english": "tired",
+    "korean": "피곤한",
+    "category": "기타"
+  },
+  {
+    "id": "710",
+    "english": "to",
+    "korean": "~으로/~까지",
+    "category": "기타"
+  },
+  {
+    "id": "711",
+    "english": "today",
+    "korean": "오늘/현재",
+    "category": "기타"
+  },
+  {
+    "id": "712",
+    "english": "together",
+    "korean": "함께",
+    "category": "기타"
+  },
+  {
+    "id": "713",
+    "english": "tomato",
+    "korean": "토마토",
+    "category": "기타"
+  },
+  {
+    "id": "714",
+    "english": "tomorrow",
+    "korean": "내일",
+    "category": "기타"
+  },
+  {
+    "id": "715",
+    "english": "tonight",
+    "korean": "오늘밤",
+    "category": "기타"
+  },
+  {
+    "id": "716",
+    "english": "too",
+    "korean": "또한/많은",
+    "category": "기타"
+  },
+  {
+    "id": "717",
+    "english": "tooth",
+    "korean": "이",
+    "category": "기타"
+  },
+  {
+    "id": "718",
+    "english": "top",
+    "korean": "꼭대기",
+    "category": "기타"
+  },
+  {
+    "id": "719",
+    "english": "touch",
+    "korean": "만지다",
+    "category": "기타"
+  },
+  {
+    "id": "720",
+    "english": "town",
+    "korean": "도시",
+    "category": "기타"
+  },
+  {
+    "id": "721",
+    "english": "toy",
+    "korean": "인형",
+    "category": "기타"
+  },
+  {
+    "id": "722",
+    "english": "train",
+    "korean": "훈련",
+    "category": "기타"
+  },
+  {
+    "id": "723",
+    "english": "travel",
+    "korean": "여행하다",
+    "category": "기타"
+  },
+  {
+    "id": "724",
+    "english": "tree",
+    "korean": "나무",
+    "category": "기타"
+  },
+  {
+    "id": "725",
+    "english": "trip",
+    "korean": "여행",
+    "category": "기타"
+  },
+  {
+    "id": "726",
+    "english": "truck",
+    "korean": "화물차",
+    "category": "기타"
+  },
+  {
+    "id": "727",
+    "english": "true",
+    "korean": "참된/진짜의",
+    "category": "기타"
+  },
+  {
+    "id": "728",
+    "english": "try",
+    "korean": "노력/시도하다",
+    "category": "기타"
+  },
+  {
+    "id": "729",
+    "english": "tulip",
+    "korean": "튤립",
+    "category": "기타"
+  },
+  {
+    "id": "730",
+    "english": "turn",
+    "korean": "돌다",
+    "category": "기타"
+  },
+  {
+    "id": "731",
+    "english": "twice",
+    "korean": "두번",
+    "category": "기타"
+  },
+  {
+    "id": "732",
+    "english": "umbrella",
+    "korean": "우산",
+    "category": "기타"
+  },
+  {
+    "id": "733",
+    "english": "uncle",
+    "korean": "삼촌",
+    "category": "기타"
+  },
+  {
+    "id": "734",
+    "english": "under",
+    "korean": "~아래에서",
+    "category": "기타"
+  },
+  {
+    "id": "735",
+    "english": "understand",
+    "korean": "이해하다",
+    "category": "기타"
+  },
+  {
+    "id": "736",
+    "english": "until",
+    "korean": "~까지",
+    "category": "기타"
+  },
+  {
+    "id": "737",
+    "english": "up",
+    "korean": "위에",
+    "category": "기타"
+  },
+  {
+    "id": "738",
+    "english": "use",
+    "korean": "사용하다",
+    "category": "기타"
+  },
+  {
+    "id": "739",
+    "english": "usual",
+    "korean": "보통의",
+    "category": "기타"
+  },
+  {
+    "id": "740",
+    "english": "vacation",
+    "korean": "휴가",
+    "category": "기타"
+  },
+  {
+    "id": "741",
+    "english": "vegetable",
+    "korean": "야채",
+    "category": "기타"
+  },
+  {
+    "id": "742",
+    "english": "very",
+    "korean": "대단히/몹시",
+    "category": "기타"
+  },
+  {
+    "id": "743",
+    "english": "video",
+    "korean": "비디오",
+    "category": "기타"
+  },
+  {
+    "id": "744",
+    "english": "village",
+    "korean": "마을",
+    "category": "기타"
+  },
+  {
+    "id": "745",
+    "english": "visit",
+    "korean": "방문하다",
+    "category": "기타"
+  },
+  {
+    "id": "746",
+    "english": "violin",
+    "korean": "바이올린",
+    "category": "기타"
+  },
+  {
+    "id": "747",
+    "english": "wait",
+    "korean": "기다리다",
+    "category": "기타"
+  },
+  {
+    "id": "748",
+    "english": "wake",
+    "korean": "잠이깨다",
+    "category": "기타"
+  },
+  {
+    "id": "749",
+    "english": "walk",
+    "korean": "걷다",
+    "category": "기타"
+  },
+  {
+    "id": "750",
+    "english": "wall",
+    "korean": "벽",
+    "category": "기타"
+  },
+  {
+    "id": "751",
+    "english": "want",
+    "korean": "원하다",
+    "category": "기타"
+  },
+  {
+    "id": "752",
+    "english": "war",
+    "korean": "전쟁",
+    "category": "기타"
+  },
+  {
+    "id": "753",
+    "english": "warm",
+    "korean": "따뜻한",
+    "category": "기타"
+  },
+  {
+    "id": "754",
+    "english": "wash",
+    "korean": "씻다",
+    "category": "기타"
+  },
+  {
+    "id": "755",
+    "english": "waste",
+    "korean": "낭비하다",
+    "category": "기타"
+  },
+  {
+    "id": "756",
+    "english": "watch",
+    "korean": "보다",
+    "category": "기타"
+  },
+  {
+    "id": "757",
+    "english": "water",
+    "korean": "물",
+    "category": "기타"
+  },
+  {
+    "id": "758",
+    "english": "way",
+    "korean": "길",
+    "category": "기타"
+  },
+  {
+    "id": "759",
+    "english": "we",
+    "korean": "우리",
+    "category": "기타"
+  },
+  {
+    "id": "760",
+    "english": "weak",
+    "korean": "약한",
+    "category": "기타"
+  },
+  {
+    "id": "761",
+    "english": "wear",
+    "korean": "옷을입다",
+    "category": "기타"
+  },
+  {
+    "id": "762",
+    "english": "weather",
+    "korean": "계절",
+    "category": "기타"
+  },
+  {
+    "id": "763",
+    "english": "week",
+    "korean": "한 주",
+    "category": "기타"
+  },
+  {
+    "id": "764",
+    "english": "welcome",
+    "korean": "환영하다",
+    "category": "기타"
+  },
+  {
+    "id": "765",
+    "english": "well",
+    "korean": "상당히",
+    "category": "기타"
+  },
+  {
+    "id": "766",
+    "english": "west",
+    "korean": "서쪽",
+    "category": "기타"
+  },
+  {
+    "id": "767",
+    "english": "wet",
+    "korean": "젖은",
+    "category": "기타"
+  },
+  {
+    "id": "768",
+    "english": "what",
+    "korean": "무엇(의문사)",
+    "category": "기타"
+  },
+  {
+    "id": "769",
+    "english": "when",
+    "korean": "언제",
+    "category": "기타"
+  },
+  {
+    "id": "770",
+    "english": "where",
+    "korean": "어디(의문사)",
+    "category": "기타"
+  },
+  {
+    "id": "771",
+    "english": "which",
+    "korean": "어느쪽(의문사)",
+    "category": "기타"
+  },
+  {
+    "id": "772",
+    "english": "white",
+    "korean": "하얀색",
+    "category": "기타"
+  },
+  {
+    "id": "773",
+    "english": "who",
+    "korean": "누구(의문사)",
+    "category": "기타"
+  },
+  {
+    "id": "774",
+    "english": "why",
+    "korean": "왜(의문사)",
+    "category": "기타"
+  },
+  {
+    "id": "775",
+    "english": "wide",
+    "korean": "넓은",
+    "category": "기타"
+  },
+  {
+    "id": "776",
+    "english": "will",
+    "korean": "~할것이다",
+    "category": "기타"
+  },
+  {
+    "id": "777",
+    "english": "win",
+    "korean": "이기다",
+    "category": "기타"
+  },
+  {
+    "id": "778",
+    "english": "wind",
+    "korean": "바람",
+    "category": "기타"
+  },
+  {
+    "id": "779",
+    "english": "window",
+    "korean": "창문",
+    "category": "기타"
+  },
+  {
+    "id": "780",
+    "english": "wing",
+    "korean": "날개",
+    "category": "기타"
+  },
+  {
+    "id": "781",
+    "english": "winter",
+    "korean": "겨울",
+    "category": "기타"
+  },
+  {
+    "id": "782",
+    "english": "with",
+    "korean": "~와함께",
+    "category": "기타"
+  },
+  {
+    "id": "783",
+    "english": "woman",
+    "korean": "여자",
+    "category": "기타"
+  },
+  {
+    "id": "784",
+    "english": "wonder",
+    "korean": "놀라다",
+    "category": "기타"
+  },
+  {
+    "id": "785",
+    "english": "wood",
+    "korean": "나무",
+    "category": "기타"
+  },
+  {
+    "id": "786",
+    "english": "word",
+    "korean": "낱말/말",
+    "category": "기타"
+  },
+  {
+    "id": "787",
+    "english": "work",
+    "korean": "일",
+    "category": "기타"
+  },
+  {
+    "id": "788",
+    "english": "world",
+    "korean": "세상",
+    "category": "기타"
+  },
+  {
+    "id": "789",
+    "english": "write",
+    "korean": "쓰다",
+    "category": "기타"
+  },
+  {
+    "id": "790",
+    "english": "wrong",
+    "korean": "나쁜",
+    "category": "기타"
+  },
+  {
+    "id": "791",
+    "english": "yeah",
+    "korean": "예(찬성/긍정)",
+    "category": "기타"
+  },
+  {
+    "id": "792",
+    "english": "year",
+    "korean": "해/1년",
+    "category": "기타"
+  },
+  {
+    "id": "793",
+    "english": "yellow",
+    "korean": "노랑색",
+    "category": "기타"
+  },
+  {
+    "id": "794",
+    "english": "yes",
+    "korean": "네(대답)",
+    "category": "기타"
+  },
+  {
+    "id": "795",
+    "english": "yesterday",
+    "korean": "어제",
+    "category": "기타"
+  },
+  {
+    "id": "796",
+    "english": "yet",
+    "korean": "아직",
+    "category": "기타"
+  },
+  {
+    "id": "797",
+    "english": "you",
+    "korean": "당신",
+    "category": "기타"
+  },
+  {
+    "id": "798",
+    "english": "young",
+    "korean": "젊은",
+    "category": "기타"
+  },
+  {
+    "id": "799",
+    "english": "zero",
+    "korean": "영(0)",
+    "category": "기타"
+  },
+  {
+    "id": "800",
+    "english": "zoo",
+    "korean": "동물원",
+    "category": "기타"
+  }
 ]
