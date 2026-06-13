@@ -1,0 +1,22 @@
+[
+  {"id": "001", "english": "apple", "korean": "사과", "category": "음식"},
+  {"id": "002", "english": "banana", "korean": "바나나", "category": "음식"},
+  {"id": "003", "english": "orange", "korean": "오렌지", "category": "음식"},
+  {"id": "004", "english": "milk", "korean": "우유", "category": "음식"},
+  {"id": "005", "english": "bread", "korean": "빵", "category": "음식"},
+  {"id": "006", "english": "dog", "korean": "개", "category": "동물"},
+  {"id": "007", "english": "cat", "korean": "고양이", "category": "동물"},
+  {"id": "008", "english": "bird", "korean": "새", "category": "동물"},
+  {"id": "009", "english": "fish", "korean": "물고기", "category": "동물"},
+  {"id": "010", "english": "elephant", "korean": "코끼리", "category": "동물"},
+  {"id": "011", "english": "school", "korean": "학교", "category": "장소"},
+  {"id": "012", "english": "book", "korean": "책", "category": "학교"},
+  {"id": "013", "english": "pencil", "korean": "연필", "category": "학교"},
+  {"id": "014", "english": "desk", "korean": "책상", "category": "학교"},
+  {"id": "015", "english": "teacher", "korean": "선생님", "category": "학교"},
+  {"id": "016", "english": "mother", "korean": "어머니", "category": "가족"},
+  {"id": "017", "english": "father", "korean": "아버지", "category": "가족"},
+  {"id": "018", "english": "red", "korean": "빨간색", "category": "색깔"},
+  {"id": "019", "english": "blue", "korean": "파란색", "category": "색깔"},
+  {"id": "020", "english": "happy", "korean": "행복한", "category": "감정"}
+]
