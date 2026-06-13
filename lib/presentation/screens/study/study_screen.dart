@@ -37,7 +37,7 @@ class _StudyScreenState extends ConsumerState<StudyScreen> {
     // Prioritize unknown words, fill with known for review
     final unknown = words.where((w) => !(progressMap[w.id]?.isKnown ?? false)).toList()..shuffle(Random());
     final known = words.where((w) => progressMap[w.id]?.isKnown == true).toList()..shuffle(Random());
-    final goal = AppConstants.defaultDailyGoal;
+    const goal = AppConstants.defaultDailyGoal;
     final unknownCount = (goal * 0.8).ceil().clamp(0, unknown.length);
     final knownCount = (goal - unknownCount).clamp(0, known.length);
     final study = [...unknown.take(unknownCount), ...known.take(knownCount)]..shuffle(Random());

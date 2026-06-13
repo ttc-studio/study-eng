@@ -34,7 +34,7 @@ class StatsScreen extends ConsumerWidget {
                 return ListView(
                   padding: const EdgeInsets.all(20),
                   children: [
-                    _SectionTitle('전체 진도'),
+                    const _SectionTitle('전체 진도'),
                     const SizedBox(height: 12),
                     _ProgressBar(
                       label: '전체',
@@ -65,7 +65,7 @@ class StatsScreen extends ConsumerWidget {
                       ),
                       const SizedBox(height: 24),
                     ],
-                    _SectionTitle('카테고리별 숙지율'),
+                    const _SectionTitle('카테고리별 숙지율'),
                     const SizedBox(height: 12),
                     ...stats.categoryStats.map((s) => Padding(
                           padding: const EdgeInsets.only(bottom: 10),
@@ -78,7 +78,7 @@ class StatsScreen extends ConsumerWidget {
                         )),
                     if (stats.recentSessions.isNotEmpty) ...[
                       const SizedBox(height: 24),
-                      _SectionTitle('최근 학습 기록'),
+                      const _SectionTitle('최근 학습 기록'),
                       const SizedBox(height: 12),
                       ...stats.recentSessions.map((s) {
                         final date = '${s.date.month}/${s.date.day}';
